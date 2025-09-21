@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./src/style.css" />
+    <link rel="icon" type="image/png" href="favicon.ico">
+    <title>Color Scheme Generator</title>
+  </head>
+  <body>
+    <header>
+      <h1>Color Scheme Generator</h1>
+      <h2>Scheme thy color!</h2>
+    </header>
+    <main>
+      <section id="option-container">
+        <input type="color" name="color-seed" id="color-seed" />
+        <select name="mode" id="mode-menu">
+          <option value="monochrome">Monochrome</option>
+          <option value="monochrome-dark">Dark Monochrome</option>
+          <option value="monochrome-light">Light Monochrome</option>
+          <option value="analogic">Analogic</option>
+          <option value="complement">Complement</option>
+          <option value="analogic-complement">Analogic Complement</option>
+          <option value="triad">Triad</option>
+          <option value="quad">Quad</option>
+        </select>
+        <button id="generate-btn">Generate Scheme</button>
+        <p>Click the hex to copy color!</p>
+      </section>
+      <section id="color-container">
+
+      </section>
+      <footer>
+        © 2025 kabroddie. All Rights Reserved.
+      </footer>
+    </main>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
